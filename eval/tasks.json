@@ -1,0 +1,499 @@
+[
+ {
+  "id": "T01",
+  "request": "What were Endeavour Group's group sales for the F26 full year, and how did they change?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "group_sales",
+    "value": "$12.2 billion",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "Group sales increased by 1.3% to $12.2 billion"
+   },
+   {
+    "key": "group_sales_growth",
+    "value": "1.3%",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "Group sales increased by 1.3% to $12.2 billion"
+   }
+  ]
+ },
+ {
+  "id": "T02",
+  "request": "What was Endeavour Group's underlying EBIT for the F26 full year, and how did it change?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "underlying_ebit",
+    "value": "$845 million",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "Group underlying EBIT fell by 8.7% to $845 million"
+   },
+   {
+    "key": "underlying_ebit_change",
+    "value": "8.7%",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "Group underlying EBIT fell by 8.7% to $845 million"
+   }
+  ]
+ },
+ {
+  "id": "T03",
+  "request": "What were underlying and statutory NPAT for Endeavour Group in F26?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "underlying_npat",
+    "value": "$363 million",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "underlying NPAT was $363 million"
+   },
+   {
+    "key": "statutory_npat",
+    "value": "$52 million",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "Group statutory NPAT was $52 million"
+   }
+  ]
+ },
+ {
+  "id": "T04",
+  "request": "What dividends did Endeavour Group declare for F26 and what was the payout ratio?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "final_dividend",
+    "value": "1.2 cents",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "final dividend of 1.2 cents per share"
+   },
+   {
+    "key": "interim_dividend",
+    "value": "10.8 cents",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "interim dividend of 10.8 cents per share"
+   },
+   {
+    "key": "payout_ratio",
+    "value": "59%",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "dividend payout ratio of 59%"
+   }
+  ]
+ },
+ {
+  "id": "T05",
+  "request": "What were cash realisation and net debt at the end of F26 for Endeavour Group?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "cash_realisation",
+    "value": "93%",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "cash realisation rate of 93%"
+   },
+   {
+    "key": "net_debt",
+    "value": "$1.9 billion",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "Net debt increased by $198 million to $1.9 billion"
+   }
+  ]
+ },
+ {
+  "id": "T06",
+  "request": "How did Endeavour Group's Retail business perform in F26?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "retail_sales",
+    "value": "$10.0 billion",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "Retail sales increased by 0.7% to $10.0 billion"
+   },
+   {
+    "key": "dm_bws_sales",
+    "value": "$9.8 billion",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "increased by 1.0% to $9.8 billion"
+   },
+   {
+    "key": "comparable_sales_growth",
+    "value": "0.5%",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "comparable store sales growth of 0.5%"
+   },
+   {
+    "key": "retail_underlying_ebit",
+    "value": "$464 million",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 3,
+    "quote": "Underlying EBIT of $464 million"
+   }
+  ]
+ },
+ {
+  "id": "T07",
+  "request": "How did Endeavour Group's Hotels business perform in F26?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "hotel_sales",
+    "value": "$2.2 billion",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 3,
+    "quote": "Hotel sales increased by 4.2% to $2.2 billion"
+   },
+   {
+    "key": "hotel_comparable_sales",
+    "value": "4.4%",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 3,
+    "quote": "comparable sales growing by 4.4%"
+   },
+   {
+    "key": "hotel_underlying_ebit",
+    "value": "$462 million",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 3,
+    "quote": "Underlying EBIT of $462 million"
+   },
+   {
+    "key": "hotel_ebit_margin",
+    "value": "21.0%",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 3,
+    "quote": "EBIT margin of 21.0%"
+   }
+  ]
+ },
+ {
+  "id": "T08",
+  "request": "What F27 outlook did Endeavour Group give for capital expenditure, hotel renewals and new gaming machines (EGMs)?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "capex_guidance",
+    "value": "$550 million and $650 million",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 3,
+    "quote": "Capital expenditure of between $550 million and $650 million"
+   },
+   {
+    "key": "hotel_renewals",
+    "value": "75",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 3,
+    "quote": "complete up to 75 renewals"
+   },
+   {
+    "key": "new_egms",
+    "value": "1,900",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 3,
+    "quote": "install 1,900 new EGMs"
+   }
+  ]
+ },
+ {
+  "id": "T09",
+  "request": "What did Endeavour Group say about its debt facilities and leverage at the end of F26?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "undrawn_facilities",
+    "value": "$990 million",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "$990 million of undrawn committed debt facilities"
+   },
+   {
+    "key": "leverage_ratio",
+    "value": "1.9x",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "underlying leverage ratio increased to 1.9x"
+   }
+  ]
+ },
+ {
+  "id": "T10",
+  "request": "What were Endeavour Group's group sales and underlying EBIT in the F26 half year (H1)?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "group_sales",
+    "value": "$6.7b",
+    "doc": "EDV_H1_F26_Profit_Announcement.pdf",
+    "page": 1,
+    "quote": "Group Sales Group Underlying1 EBIT Group Underlying1 NPAT Group Statutory NPAT Underlying Cash realisation1 Interim dividend per share $6.7b"
+   },
+   {
+    "key": "underlying_ebit",
+    "value": "$563 million",
+    "doc": "EDV_H1_F26_Profit_Announcement.pdf",
+    "page": 1,
+    "quote": "Group Underlying EBIT of $563 million"
+   }
+  ]
+ },
+ {
+  "id": "T11",
+  "request": "What were underlying NPAT, statutory NPAT and the interim dividend for Endeavour Group in H1 F26?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "underlying_npat",
+    "value": "$278m",
+    "doc": "EDV_H1_F26_Profit_Announcement.pdf",
+    "page": 1,
+    "quote": "$6.7b $563m $278m $247m 165% 10.8c"
+   },
+   {
+    "key": "statutory_npat",
+    "value": "$247m",
+    "doc": "EDV_H1_F26_Profit_Announcement.pdf",
+    "page": 1,
+    "quote": "$6.7b $563m $278m $247m 165% 10.8c"
+   },
+   {
+    "key": "interim_dividend",
+    "value": "10.8c",
+    "doc": "EDV_H1_F26_Profit_Announcement.pdf",
+    "page": 1,
+    "quote": "$6.7b $563m $278m $247m 165% 10.8c"
+   }
+  ]
+ },
+ {
+  "id": "T12",
+  "request": "How did Endeavour Group's Retail business perform in H1 F26, including online?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "retail_sales",
+    "value": "$5.5 billion",
+    "doc": "EDV_H1_F26_Profit_Announcement.pdf",
+    "page": 2,
+    "quote": "Total Retail sales increased by 0.2% to $5.5 billion"
+   },
+   {
+    "key": "online_sales",
+    "value": "$608 million",
+    "doc": "EDV_H1_F26_Profit_Announcement.pdf",
+    "page": 2,
+    "quote": "Online sales grew by 35.1% to $608 million"
+   },
+   {
+    "key": "retail_underlying_ebit",
+    "value": "$327 million",
+    "doc": "EDV_H1_F26_Profit_Announcement.pdf",
+    "page": 2,
+    "quote": "Retail delivered Underlying EBIT of $327 million"
+   }
+  ]
+ },
+ {
+  "id": "T13",
+  "request": "How did Endeavour Group's Hotels business perform in H1 F26?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "hotel_sales",
+    "value": "$1.2 billion",
+    "doc": "EDV_H1_F26_Profit_Announcement.pdf",
+    "page": 2,
+    "quote": "Hotel sales increased by 4.4% to $1.2 billion"
+   },
+   {
+    "key": "hotel_underlying_ebit",
+    "value": "$275 million",
+    "doc": "EDV_H1_F26_Profit_Announcement.pdf",
+    "page": 2,
+    "quote": "Hotels delivered Underlying EBIT of $275 million"
+   }
+  ]
+ },
+ {
+  "id": "T14",
+  "request": "What did the first-quarter F26 trading update report for Group sales, Dan Murphy's and BWS sales, and Hotels sales?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "group_sales",
+    "value": "3,091",
+    "doc": "EDV_Q1_F26_Trading_Update.pdf",
+    "page": 1,
+    "quote": "Total first quarter Group sales 3,091 3,101"
+   },
+   {
+    "key": "dm_bws_sales",
+    "value": "2,442",
+    "doc": "EDV_Q1_F26_Trading_Update.pdf",
+    "page": 1,
+    "quote": "Dan Murphy's and BWS 2,442 2,466"
+   },
+   {
+    "key": "hotels_sales",
+    "value": "592",
+    "doc": "EDV_Q1_F26_Trading_Update.pdf",
+    "page": 1,
+    "quote": "Hotels 592 567 4.4%"
+   }
+  ]
+ },
+ {
+  "id": "T15",
+  "request": "What did Endeavour Group say about pub+ members and team size in its Q1 F26 update?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "pub_plus_members",
+    "value": "560,000",
+    "doc": "EDV_Q1_F26_Trading_Update.pdf",
+    "page": 2,
+    "quote": "over 560,000 active members"
+   },
+   {
+    "key": "team_members",
+    "value": "30,000",
+    "doc": "EDV_Q1_F26_Trading_Update.pdf",
+    "page": 2,
+    "quote": "Our 30,000 team members"
+   }
+  ]
+ },
+ {
+  "id": "T16",
+  "request": "What were Endeavour Group's Q1 F27 Group sales, Retail sales and Hotels sales?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "group_sales",
+    "value": "3,178",
+    "doc": "Endeavour_Group_Q1_F27_Trading_Update.pdf",
+    "page": 1,
+    "quote": "Total Group Sales 3,178 3,091 2.8%"
+   },
+   {
+    "key": "retail_sales",
+    "value": "2,575",
+    "doc": "Endeavour_Group_Q1_F27_Trading_Update.pdf",
+    "page": 1,
+    "quote": "Retail 2,575 2,499 3.0%"
+   },
+   {
+    "key": "hotels_sales",
+    "value": "603",
+    "doc": "Endeavour_Group_Q1_F27_Trading_Update.pdf",
+    "page": 1,
+    "quote": "Hotels 603 592 1.9%"
+   }
+  ]
+ },
+ {
+  "id": "T17",
+  "request": "How many net new Dan Murphy's stores and net new BWS stores, and what pub+ scan rate, did Endeavour Group report in its Q1 F27 update?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "dm_net_new_stores",
+    "value": "3 (net)",
+    "doc": "Endeavour_Group_Q1_F27_Trading_Update.pdf",
+    "page": 1,
+    "quote": "Dan Murphy's added 3 (net) new stores"
+   },
+   {
+    "key": "bws_net_new_stores",
+    "value": "2 (net)",
+    "doc": "Endeavour_Group_Q1_F27_Trading_Update.pdf",
+    "page": 1,
+    "quote": "BWS added 2 (net) new stores"
+   },
+   {
+    "key": "pub_plus_scan_rate",
+    "value": "38%",
+    "doc": "Endeavour_Group_Q1_F27_Trading_Update.pdf",
+    "page": 1,
+    "quote": "record 38% scan rate"
+   }
+  ]
+ },
+ {
+  "id": "T18",
+  "request": "What was the effect of significant items on Endeavour Group's F26 result?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "significant_items",
+    "value": "$372 million",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "net expense of $372 million (pre-tax) related to Significant Items"
+   },
+   {
+    "key": "statutory_npat",
+    "value": "$52 million",
+    "doc": "Endeavour_F26_Full-Year_Profit_Announcement_24_August_2026.pdf",
+    "page": 2,
+    "quote": "Group statutory NPAT was $52 million"
+   }
+  ]
+ },
+ {
+  "id": "T19",
+  "request": "How many Dan Murphy's stores, BWS stores and Hotels does Endeavour Group have in its 2026 annual report?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "dan_murphys_stores",
+    "value": "288",
+    "doc": "2026_Endeavour_Group_Annual_Report.pdf",
+    "page": 4,
+    "quote": "288 Dan Murphy's stores"
+   },
+   {
+    "key": "bws_stores",
+    "value": "1,451",
+    "doc": "2026_Endeavour_Group_Annual_Report.pdf",
+    "page": 4,
+    "quote": "1,451 BWS stores"
+   },
+   {
+    "key": "hotels",
+    "value": "351",
+    "doc": "2026_Endeavour_Group_Annual_Report.pdf",
+    "page": 4,
+    "quote": "351 Hotels (including four managed clubs)"
+   }
+  ]
+ },
+ {
+  "id": "T20",
+  "request": "What cost reduction did Endeavour Group target for F27 at its 2026 investor day?",
+  "ticker": "EDV",
+  "facts": [
+   {
+    "key": "cost_reduction_f27",
+    "value": "$100m",
+    "doc": "2026_Investor_Day_Presentation_FINAL.pdf",
+    "page": 12,
+    "quote": "~$100m in cost reduction across F27"
+   }
+  ]
+ }
+]

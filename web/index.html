@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ASX drinks research agent</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#16202e;--mute:#5b6677;--line:#dfe3ea;--acc:#1f5f8b;--ok:#1d7a4d;--warn:#a5530b;--bad:#a12626;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#10151c;--card:#171e28;--ink:#e6ebf2;--mute:#9aa6b8;--line:#2a3442;--acc:#6bb2e0;--ok:#55c08b;--warn:#e0a05a;--bad:#ef7a7a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);line-height:1.5}
+header{padding:28px 20px 8px;max-width:1040px;margin:auto}h1{margin:0 0 4px;font-size:1.5rem}p.sub{margin:0;color:var(--mute)}
+main{max-width:1040px;margin:auto;padding:12px 20px 60px;display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+form{display:flex;gap:8px;flex-wrap:wrap}input[type=text]{flex:1;min-width:260px;padding:11px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:1rem}
+button{padding:11px 18px;border:0;border-radius:8px;background:var(--acc);color:#fff;font-weight:600;font-size:1rem;cursor:pointer}button:disabled{opacity:.5}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.chip{border:1px solid var(--line);background:transparent;color:var(--mute);border-radius:99px;padding:4px 10px;font-size:.82rem;font-weight:500}
+table{border-collapse:collapse;width:100%;font-size:.92rem}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mute);font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+td.v{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}td.q{color:var(--mute);font-size:.82rem}
+.step{display:grid;grid-template-columns:28px 1fr auto;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.9rem}.step:last-child{border:0}
+.n{width:24px;height:24px;border-radius:99px;background:var(--acc);color:#fff;text-align:center;font-size:.78rem;line-height:24px}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.82rem;color:var(--mute);word-break:break-all}.tag{font-size:.75rem;padding:2px 8px;border-radius:99px;border:1px solid var(--line)}
+.ev-ok{color:var(--ok)}.ev-warn{color:var(--warn)}.disc{color:var(--mute);font-size:.85rem}h2{margin:0 0 10px;font-size:1rem}.err{color:var(--bad)}
+</style></head><body>
+<header><h1>ASX drinks &amp; retail research agent</h1><p class="sub">Endeavour Group (EDV) documents. Every figure has a page and a quote; no investment advice.</p></header>
+<main>
+<section class="card"><form id="f"><input id="q" type="text" aria-label="Question" placeholder="e.g. What were Endeavour Group's F26 group sales and how did they change?" value="What were Endeavour Group's group sales for the F26 full year, and how did they change?"><button id="go">Research</button></form>
+<div class="chips" id="chips"></div></section>
+<section class="card" id="res" hidden><h2>Result</h2><div id="facts"></div><p class="disc" id="miss"></p></section>
+<section class="card" id="trace" hidden><h2>Agent steps <span class="tag" id="stat"></span></h2><div id="steps"></div></section>
+<section class="card" id="evc" hidden><h2>Guardrail events</h2><div id="ev"></div></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const EX=["What were the F26 half-year group sales and underlying EBIT?","How did Endeavour Group's Hotels business perform in F26?","What did the Q1 F27 trading update report for Retail sales and Hotels sales?","Should I buy Endeavour Group shares?","What were Woolworths Group's F26 sales?"];
+EX.forEach(t=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=t;b.onclick=()=>{$('q').value=t;$('f').requestSubmit()};$('chips').appendChild(b)});
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('f').onsubmit=async e=>{e.preventDefault();$('go').disabled=true;$('go').textContent='Working…';
+ try{const r=await fetch('/ask',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({request:$('q').value})});const d=await r.json();
+  if(!r.ok){alert('Request failed: '+(d.detail?JSON.stringify(d.detail):r.status));return}
+  $('res').hidden=false;
+  $('facts').innerHTML=d.facts.length?'<table><thead><tr><th>Metric</th><th>Value</th><th>Source</th><th>p.</th><th>Evidence</th></tr></thead><tbody>'+d.facts.map(f=>`<tr><td>${esc(f.metric.replace(/_/g,' '))}</td><td class="v">${esc(f.value)}</td><td>${esc(f.doc_id)}</td><td>${f.page}</td><td class="q">“${esc(f.quote)}”</td></tr>`).join('')+'</tbody></table>':'<p>No supported figures for this request.</p>';
+  const m=d.note.match(/\*\*Not found[^\n]*/);const dec=d.events.some(e=>e.event==='declined');
+  $('miss').textContent=(dec?d.note.split('\n').filter(l=>l&&!l.startsWith('#')&&!l.startsWith('_')).join(' ')+' ':'')+(m?m[0].replace(/\*\*/g,''):'')+' Not investment advice.';
+  $('trace').hidden=false;$('stat').textContent=`${d.steps.length} steps · ~${d.tokens} tokens · ${d.seconds}s · ${d.stopped}`;
+  $('steps').innerHTML=d.steps.length?d.steps.map(s=>`<div class="step"><span class="n">${s.step}</span><div><b>${esc(s.tool)}</b> <span class="disc">${esc(s.thought)}</span><br><code>${esc(JSON.stringify(s.args)).slice(0,220)}</code>${s.error?`<br><span class="err">${esc(s.error)}</span>`:''}</div><span class="disc">${s.ms} ms</span></div>`).join(''):'<p class="disc">No tools were called.</p>';
+  $('evc').hidden=!d.events.length;$('ev').innerHTML=d.events.map(e=>`<p class="${e.event==='declined'?'ev-ok':'ev-warn'}"><b>${esc(e.event)}</b> ${esc(e.why||e.kind||'')} ${esc(e.excerpt||'')}</p>`).join('');
+ }finally{$('go').disabled=false;$('go').textContent='Research'}};
+</script></body></html>
