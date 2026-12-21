@@ -35,3 +35,8 @@ Bullet glyphs arrive as private-use characters (`U+E000..F8FF`), sometimes glued
 
 ## ADR-010: Licence tool
 P01 gold Parquet is materialised into in-memory DuckDB tables, then `enable_external_access=false` and `lock_configuration=true`. Queries are wrapped in a row limit and interrupted after a timeout.
+
+## ADR-011: Apple-style interface
+**Decision.** The dashboard (and the P03 and P05 web UIs) use an Apple-style system: SF system font stack, grouped grey background with white cards and hairlines, a segmented control for pages, a translucent sticky toolbar for filters (solid when the user asks for reduced transparency), tabular numerals, 28 px controls on desktop and 44 px on touch, 2 px focus rings, reduced-motion support, and light/dark from the system setting with no in-app switch. The brand colour is kept to the title mark and the main data series rather than a header band.
+**Verification.** Chart colours are CSS variables (no hard-coded hex in `app.js`, tested); every series and text colour is tested for WCAG contrast against the card colour in both appearances (3:1 for graphics, 4.5:1 for text). Not verified: VoiceOver, increased-contrast mode, and real touch devices. The Apple HIG reference pages were not available in this session, so this follows the design skill's summary rules, not the pages themselves.
+
