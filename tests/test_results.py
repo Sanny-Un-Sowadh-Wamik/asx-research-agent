@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -24,7 +25,6 @@ def test_readme_results_are_generated_from_eval_json():
     text = (ROOT / "README.md").read_text()
     m = re.search(r"<!-- results:start -->\n(.*?)\n<!-- results:end -->", text, re.S)
     assert m and m.group(1) == render_readme.render_results(ROOT), "README results are stale: run make readme"
-    assert (ROOT / "docs/RESUME_BULLETS.md").read_text() == render_readme.render_bullets(ROOT) + "\n"
 
 
 def test_eval_json_is_internally_consistent():
@@ -46,11 +46,9 @@ def test_every_label_has_quote_page_and_value_in_quote():
 
 
 def test_no_secrets_or_pdfs_committed():
-    tracked = [
-        p
-        for p in ROOT.rglob("*")
-        if p.is_file() and ".git/" not in str(p) and "data" not in p.relative_to(ROOT).parts[:1]
-    ]
+    names = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    tracked = [ROOT / n for n in names.splitlines() if (ROOT / n).is_file()]
+    assert tracked, "git ls-files returned nothing"
     assert not [p for p in tracked if p.suffix == ".pdf"]
     for p in tracked:
         if p.suffix in {".py", ".md", ".yml", ".toml", ".json", ".html"} and "results" not in p.parts:

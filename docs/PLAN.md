@@ -1,6 +1,6 @@
 # P05 plan (written before building)
 
-## Feasibility and what is allowed (the brief's milestone 1)
+## Feasibility and what is allowed
 - **ASX announcements platform: not used.** ASX's website terms (https://www.asx.com.au/content/asx/home/legals/terms-of-use.html, read 2026-12-22) prohibit
   using "any spider, screen scraper, robot, other similar software or device ... to use or access the Site in any way whatsoever, including monitoring,
   downloading or copying any content" without ASX's prior written consent, and restrict reuse to personal, non-commercial purposes. ASX's robots.txt allows

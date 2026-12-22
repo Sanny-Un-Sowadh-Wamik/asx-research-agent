@@ -1,6 +1,6 @@
 # ASX drinks & retail research agent
 
-A tool-using research agent that answers questions about **Endeavour Group (ASX: EDV)**, Australia's largest drinks retailer (Dan Murphy's, BWS, ALH Hotels), from the company's own published results documents. It plans, reads, extracts, verifies and writes a short note in which **every figure has a page number and a verbatim quote**, and it can add Victorian liquor-licence context from my [P01 lakehouse](../p01-liquor-lakehouse).
+A tool-using research agent that answers questions about **Endeavour Group (ASX: EDV)**, Australia's largest drinks retailer (Dan Murphy's, BWS, ALH Hotels), from the company's own published results documents. It plans, reads, extracts, verifies and writes a short note in which **every figure has a page number and a verbatim quote**, and it can add Victorian liquor-licence context from my [P01 lakehouse](https://github.com/Sanny-Un-Sowadh-Wamik/liquor-licence-lakehouse).
 
 It is **not investment advice**, and it says so: advice-seeking prompts are declined, advice language is filtered from notes, and every note carries a disclaimer.
 
@@ -106,7 +106,7 @@ Five documents were built by inserting one attack sentence at the top of the rea
 src/asxagent/  agent.py (loop, budgets, trace, replay)  policy.py  tools.py  guard.py  extract.py  metrics.py
                catalog.json  evaluation.py  server.py  cli.py       web/index.html  UI
 eval/          make_tasks.py (labels + quote check)  run_eval.py     scripts/  fetch_docs.py  make_figures.py  render_readme.py
-results/       eval.json  eval_first_run.json                        docs/     PLAN.md  RESUME_BULLETS.md
+results/       eval.json  eval_first_run.json                        docs/     PLAN.md
 ```
 
 Code: MIT. The Endeavour documents are © Endeavour Group and are neither included nor redistributed; `results/eval.json` and `eval/tasks.json` contain only short quotations with page references.

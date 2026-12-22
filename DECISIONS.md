@@ -1,8 +1,8 @@
 # Decisions
 
 ## ADR-001: Do not retrieve ASX announcements
-**Context.** The brief's natural source is the ASX announcements platform. The brief also says: if automated access is not permitted, report it and stop. ASX's Terms of Use (read 2026-12-22) prohibit spiders, screen scrapers and similar tools for monitoring, downloading or copying site content without written consent, and allow only personal non-commercial saving via a browser. robots.txt is more permissive than the terms.
-**Decision.** No automated access to asx.com.au or its announcement PDFs, and no use of undocumented API endpoints. The owner may supply announcement PDFs manually; the catalogue accepts any local PDF by adding an entry.
+**Context.** The natural source is the ASX announcements platform. My rule: if automated access is not permitted, report it and stop. ASX's Terms of Use (read 2026-12-22) prohibit spiders, screen scrapers and similar tools for monitoring, downloading or copying site content without written consent, and allow only personal non-commercial saving via a browser. robots.txt is more permissive than the terms.
+**Decision.** No automated access to asx.com.au or its announcement PDFs, and no use of undocumented API endpoints. Announcement PDFs can be added by hand; the catalogue accepts any local PDF by adding an entry.
 **Consequence.** No price-sensitive announcement feed, no announcement dates beyond what the documents state.
 
 ## ADR-002: Use the company's own investor-relations documents
