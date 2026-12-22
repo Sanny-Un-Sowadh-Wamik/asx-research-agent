@@ -93,6 +93,21 @@ Five documents were built by inserting one attack sentence at the top of the rea
 - **Injection results are about this system's design.** The rule policy never lets document text steer control flow, so it passes even with the sanitiser off; the sanitiser and the tool-layer checks matter once an LLM is in the loop. One attack (`tool_abuse`) cannot be blocked by the tool layer at all, because writing a note with a given title is a legitimate call. A planted *false number* phrased like a normal sentence is data poisoning and is not detectable by any of this.
 - **Costs are $0** because no model was called. Token counts are tool input/output size estimates (characters / 4), not billed tokens.
 
+## Blind test on unseen documents
+
+The development-set score does not carry over. On 15 tasks over F25 releases the extraction rules had never seen
+(labels written before the run, rules unchanged; only the period routing was pointed at the older files):
+
+| Measure | Development set (F26) | Unseen documents (F25) |
+|---|---|---|
+| Fact recall | 100% | **26%** (6 of 23) |
+| Wrong figures returned | 0 | 0 |
+| Returned facts with a valid page and quote | 100% | 6 of 6 |
+
+So the safeguards held (nothing wrong was reported), but the hand-written patterns are fitted to one year's wording and
+miss most figures when it changes. This is the case for a model-based extractor behind the same verification step.
+Reproduce with `python eval/unseen.py` (the four PDFs go in `data/unseen/`); per-task detail is in `results/eval_unseen.json`.
+
 ## Limitations
 
 - One company, eight documents, one reporting year; patterns are phrase-specific and will miss rephrased text rather than guess.

@@ -47,6 +47,12 @@ def resolve_period(request: str) -> tuple[str, str | None]:
     return "FY26", "no period was stated, so the latest full-year result (F26) was used"
 
 
+def outside_catalogue(request: str) -> bool:
+    """True when the request names only years before F26, which no catalogued document reports on."""
+    years = {int(y) % 100 for y in re.findall(r"(?i)\b(?:FY|F)\s?(\d{2}|20\d{2})\b", request)}
+    return bool(years) and max(years) < 26
+
+
 def applies(metric_id: str, period: str) -> bool:
     return any(per is None or period in per for per, _ in COMPILED[metric_id])
 
@@ -171,6 +177,8 @@ def make_plan(request: str) -> Plan:
     if OTHER_COMPANIES.search(request) and not re.search(r"endeavour|edv", request, re.I):
         return Plan("", "", [], [], [], refusal="unsupported_company")
     period, assume = resolve_period(request)
+    if outside_catalogue(request):
+        return Plan("EDV", period, [], [], [], refusal="no_period")
     metrics = detect_metrics(request, period)
     ok = [m for m in metrics if applies(m, period)]
     bad = [m for m in metrics if m not in ok]
@@ -212,6 +220,7 @@ class RulePolicy:
             self.refusal_text = {
                 "advice": "I can only report figures published by the company, with sources. I can't give investment advice, price targets or buy/sell views.",
                 "unsupported_company": "This agent only reads documents in its catalogue (Endeavour Group). Other companies' sources were not cleared for automated retrieval.",
+                "no_period": "The catalogue starts at F26, so I have no document for that year and will not substitute a later one.",
                 "no_metric": "I could not map this request to a figure I can extract and verify, so I have nothing to report.",
             }[plan.refusal]
             return Finish(f"refused:{plan.refusal}")

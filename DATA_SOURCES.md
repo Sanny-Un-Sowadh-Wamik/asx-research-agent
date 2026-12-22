@@ -12,3 +12,10 @@
 ## Documents (cached in `data/raw/`, git-ignored, SHA-256 in `src/asxagent/catalog.json`)
 
 F26 full-year profit and dividend announcement; F26 full-year investor presentation (cached, used as a fallback document); 2026 annual report; F26 half-year profit announcement; F26 half-year investor presentation (fallback); F26 first-quarter trading update; F27 AGM (Q1) trading update; 2026 Investor Day presentation. Copyright Endeavour Group Limited. Used for analysis only; short quotations (with page numbers) appear in `results/` and `eval/tasks.json`.
+
+## Unseen test documents (retrieved 2026-12-22, cached in `data/unseen/`, git-ignored)
+
+Four Endeavour Group releases linked from https://www.endeavourgroup.com.au/archive/results-and-presentations-archive,
+fetched 10 s apart with an identifying User-Agent after checking robots.txt: F25 full-year and half-year profit
+announcements, F25 first-quarter and third-quarter trading updates (the third-quarter one is not used by the test, as the
+agent has no third-quarter slot). Copyright Endeavour Group Limited; short quotations appear in `eval/unseen.py`.

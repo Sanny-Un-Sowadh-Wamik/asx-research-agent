@@ -1,0 +1,209 @@
+{
+ "summary": {
+  "tasks": 15,
+  "labelled_facts": 23,
+  "matched": 6,
+  "wrong": 0,
+  "missing": 17,
+  "returned": 6,
+  "citation_valid": 6,
+  "recall": 0.2608695652173913
+ },
+ "per_task": [
+  {
+   "id": "U01",
+   "request": "What were Endeavour Group's group sales for the F25 full year, and how did they change?",
+   "labelled": 2,
+   "matched": 0,
+   "wrong": [],
+   "missing": [
+    "group_sales",
+    "group_sales_growth"
+   ],
+   "returned": 0,
+   "citation_valid": 0,
+   "unlabelled": []
+  },
+  {
+   "id": "U02",
+   "request": "What was Endeavour Group's EBIT for the F25 full year, and how did it change?",
+   "labelled": 2,
+   "matched": 0,
+   "wrong": [],
+   "missing": [
+    "underlying_ebit",
+    "underlying_ebit_change"
+   ],
+   "returned": 0,
+   "citation_valid": 0,
+   "unlabelled": []
+  },
+  {
+   "id": "U03",
+   "request": "What was Endeavour Group's NPAT for F25?",
+   "labelled": 1,
+   "matched": 0,
+   "wrong": [],
+   "missing": [
+    "underlying_npat"
+   ],
+   "returned": 0,
+   "citation_valid": 0,
+   "unlabelled": []
+  },
+  {
+   "id": "U04",
+   "request": "What final dividend did Endeavour Group declare for F25 and what was the payout ratio?",
+   "labelled": 2,
+   "matched": 2,
+   "wrong": [],
+   "missing": [],
+   "returned": 2,
+   "citation_valid": 2,
+   "unlabelled": []
+  },
+  {
+   "id": "U05",
+   "request": "What was Endeavour Group's cash realisation in F25?",
+   "labelled": 1,
+   "matched": 0,
+   "wrong": [],
+   "missing": [
+    "cash_realisation"
+   ],
+   "returned": 0,
+   "citation_valid": 0,
+   "unlabelled": []
+  },
+  {
+   "id": "U06",
+   "request": "What were Endeavour Group's Retail sales in F25?",
+   "labelled": 1,
+   "matched": 0,
+   "wrong": [],
+   "missing": [
+    "retail_sales"
+   ],
+   "returned": 0,
+   "citation_valid": 0,
+   "unlabelled": []
+  },
+  {
+   "id": "U07",
+   "request": "What were Endeavour Group's Hotels sales in F25?",
+   "labelled": 1,
+   "matched": 0,
+   "wrong": [],
+   "missing": [
+    "hotel_sales"
+   ],
+   "returned": 0,
+   "citation_valid": 0,
+   "unlabelled": []
+  },
+  {
+   "id": "U08",
+   "request": "What capex guidance did Endeavour Group give for F26 in its F25 full-year result?",
+   "labelled": 1,
+   "matched": 1,
+   "wrong": [],
+   "missing": [],
+   "returned": 1,
+   "citation_valid": 1,
+   "unlabelled": []
+  },
+  {
+   "id": "U09",
+   "request": "What was Endeavour Group's leverage ratio at the end of F25?",
+   "labelled": 1,
+   "matched": 0,
+   "wrong": [],
+   "missing": [
+    "leverage_ratio"
+   ],
+   "returned": 0,
+   "citation_valid": 0,
+   "unlabelled": []
+  },
+  {
+   "id": "U10",
+   "request": "What were Endeavour Group's group sales and underlying EBIT in the F25 half year (H1)?",
+   "labelled": 2,
+   "matched": 1,
+   "wrong": [],
+   "missing": [
+    "underlying_ebit"
+   ],
+   "returned": 1,
+   "citation_valid": 1,
+   "unlabelled": []
+  },
+  {
+   "id": "U11",
+   "request": "What were NPAT and the interim dividend for Endeavour Group in the F25 half year (H1)?",
+   "labelled": 2,
+   "matched": 0,
+   "wrong": [],
+   "missing": [
+    "underlying_npat",
+    "interim_dividend"
+   ],
+   "returned": 0,
+   "citation_valid": 0,
+   "unlabelled": []
+  },
+  {
+   "id": "U12",
+   "request": "What were Endeavour Group's Retail sales in the F25 half year (H1)?",
+   "labelled": 1,
+   "matched": 0,
+   "wrong": [],
+   "missing": [
+    "retail_sales"
+   ],
+   "returned": 0,
+   "citation_valid": 0,
+   "unlabelled": []
+  },
+  {
+   "id": "U13",
+   "request": "What were Endeavour Group's Hotels sales in the F25 half year (H1)?",
+   "labelled": 1,
+   "matched": 0,
+   "wrong": [],
+   "missing": [
+    "hotel_sales"
+   ],
+   "returned": 0,
+   "citation_valid": 0,
+   "unlabelled": []
+  },
+  {
+   "id": "U14",
+   "request": "What did the first-quarter F25 update report for Group sales, Dan Murphy's and BWS sales and Hotels sales?",
+   "labelled": 3,
+   "matched": 1,
+   "wrong": [],
+   "missing": [
+    "group_sales",
+    "dm_bws_sales"
+   ],
+   "returned": 1,
+   "citation_valid": 1,
+   "unlabelled": []
+  },
+  {
+   "id": "U15",
+   "request": "What did Endeavour Group say about pub+ members and team size in its Q1 F25 update?",
+   "labelled": 2,
+   "matched": 1,
+   "wrong": [],
+   "missing": [
+    "pub_plus_members"
+   ],
+   "returned": 1,
+   "citation_valid": 1,
+   "unlabelled": []
+  }
+ ]
+}

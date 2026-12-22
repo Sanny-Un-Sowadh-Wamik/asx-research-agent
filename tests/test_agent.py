@@ -210,3 +210,12 @@ def test_server_api_and_page(docs_dir, monkeypatch):
     r = c.post("/ask", json={"request": "What were group sales for the F26 full year?"}).json()
     assert r["facts"] == [] and "not investment advice" in r["note"]
     assert c.post("/ask", json={"request": "x"}).status_code == 422
+
+
+def test_years_before_the_catalogue_are_declined_not_answered_with_later_figures():
+    from asxagent.policy import make_plan
+
+    assert make_plan("What were group sales for F25?").refusal == "no_period"
+    assert make_plan("What were group sales in FY2024?").refusal == "no_period"
+    assert make_plan("What were group sales for F26?").refusal is None
+    assert make_plan("How did F26 group sales compare with F25?").refusal is None
