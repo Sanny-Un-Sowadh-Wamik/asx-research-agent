@@ -108,6 +108,9 @@ So the safeguards held (nothing wrong was reported), but the hand-written patter
 miss most figures when it changes. This is the case for a model-based extractor behind the same verification step.
 Reproduce with `python eval/unseen.py` (the four PDFs go in `data/unseen/`); per-task detail is in `results/eval_unseen.json`.
 
+A model-based extractor using the same page-and-quote verification is written (`eval/llm_extract.py`) and unit-tested
+with a mocked model. It has **not been run against a real model yet**, so no result is claimed for it.
+
 ## Limitations
 
 - One company, eight documents, one reporting year; patterns are phrase-specific and will miss rephrased text rather than guess.
